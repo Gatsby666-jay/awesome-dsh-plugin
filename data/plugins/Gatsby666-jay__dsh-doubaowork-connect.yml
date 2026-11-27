@@ -1,0 +1,7 @@
+url: https://github.com/Gatsby666-jay/dsh-doubaowork-connect
+name: Gatsby666-jay/dsh-doubaowork-connect
+category: model
+description:
+  en: 'Connects the locally signed-in Doubao work client to DeepSeek Harness as a model provider. The model catalog and each model credit multiplier are read from Doubao upstream on every refresh, image input is switched on per model, several accounts can be pooled with automatic failover, and quota plus daily check-in status are shown as read-only readings in a settings card and a composer pill.'
+  zh: '把本机已登录的豆包工作接入 DeepSeek Harness 模型选择器。模型清单与各模型的积分倍率在每次刷新时从豆包上游读取，图片输入可按模型开关，支持多账号池与自动换号，额度与每日签到状态以只读读数显示在设置卡片与输入框胶囊里。'
+icon: https://raw.githubusercontent.com/Gatsby666-jay/dsh-doubaowork-connect/main/assets/icon-180.png
